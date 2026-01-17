@@ -1,0 +1,169 @@
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  height: 1000px;
+}
+
+.main {
+  margin: 140px auto 100px auto;
+  max-width: 1100px;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+.reviewoforder {
+  font-weight: 700;
+  font-size: 22px;
+  margin-bottom: 18px;
+}
+
+.orders-placeorder {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  grid-gap: 12px;
+  align-items: start;
+}
+
+.placeorder {
+  display: block;
+  border: 1px solid rgb(222, 222, 222);
+  border-radius: 3px;
+  padding: 18px;
+  max-width: 350px;
+}
+
+.infoandcost {
+  display: grid;
+  grid-template-columns: 1fr auto;
+}
+
+.payment-info {
+  font-size: 15px;
+  margin-bottom: 9px;
+}
+
+.divider {
+  width: 16%;
+  margin-left: 262px;
+  margin-bottom: 9px;
+  border: 1px solid #c1baba;
+}
+
+.divider2 {
+  margin-top: -7px;
+  margin-bottom: 0;
+}
+
+.finalcost {
+  display: grid;
+  color: rgb(177, 39, 4);
+  grid-template-columns: 1fr auto;
+  font-weight: 700;
+  font-size: 18px;
+  padding-top: 18px;
+  margin-bottom: 9px;
+}
+
+.placeorderbutton {
+  width: 100%;
+  background-color: rgb(255, 216, 20);
+  border: 1px solid rgb(255, 216, 20);
+  height: 43px;
+  margin: 11px 0 5px 0;
+  border-radius: 8px;
+}
+
+.placeorderbutton:hover {
+  background-color: rgb(247, 202, 0);
+  cursor: pointer;
+}
+
+.placeorderbutton:active {
+  background-color: rgb(255, 216, 20);
+}
+
+.cart-item {
+  border: 1px solid rgb(222, 222, 222);
+  padding: 18px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+}
+
+.delivery-date {
+  font-size: 19px;
+  color: rgb(0, 118, 0);
+  margin-bottom: 22px;
+  font-weight: 700;
+  margin-top: 5px;
+
+}
+
+.order-details {
+  display: grid;
+  grid-template-columns: 100px 1fr 1fr;
+  column-gap: 25px;
+}
+
+.image-product {
+  width: 100%;
+}
+
+.product-cost-indetails {
+  font-size: 15px;
+  font-weight: 700;
+  color: rgb(177, 39, 4);
+  margin-bottom: 5px;
+}
+
+.product-name {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.link-primary {
+  color: rgb(1, 124, 182);
+  margin-left: 3px;
+  cursor: pointer;
+}
+
+.link-primary:hover {
+  color: rgb(196, 80, 0)
+}
+
+.deliverydates {
+  margin-top: 8px;
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.delivery-option-date {
+  color: rgb(0, 118, 0);
+  margin-bottom: 3px;
+  font-weight: 500;
+}
+
+.delivery-option-price {
+  font-size: 15px;
+  color: rgb(120, 120, 120);
+}
+
+.delivery-option {
+  margin-left: 0;
+}
+.product-quantity-input{
+  width: 30px;
+  display: none;
+}
+.save-quantity-link{
+  display: none;
+}
+.is-editing .product-quantity-input,
+.is-editing .save-quantity-link{
+  display: initial;
+}
+.is-editing .quantity-label,
+.is-editing .update-quantity-link{
+  display: none;
+}

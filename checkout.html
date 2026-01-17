@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Document</title>
+  <link rel="stylesheet" href="style/checkout/checkoutheader.css">
+  <link rel="stylesheet" href="style/checkout/checkout.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="checkout-header">
+    <div class="checkout-content">
+      <div style="width: 150px;">
+        <a class="amazon-logo-link" href="amazon.html">
+          <img class="amazon-logo" src="images/amazon-logo.png" alt="amazon-logo">
+        </a>
+      </div>
+      <div class="middle-section">Checkout (<a class="" href="amazon.html"><span class="js-cart-quantity"></span> items</a>)</div>
+      <div class="right-side" style="width: 150px;">
+        <img src="images/icons/checkout-lock-icon.png" alt="">
+      </div>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="reviewoforder">Review your order</div>
+    <div class="orders-placeorder">
+      <div class="products js-products">
+        <!-- Products will be added here dynamically -->
+    </div>
+    <div class="placeorder">
+      <div style="font-size: 18px; font-weight: 600;  margin-bottom: 12px;">
+        Order Summary
+      </div>
+      <div class="infoandcost payment-info">
+        <div>Items (3):</div>
+        <div>$42.75</div>
+      </div>
+      <div style="margin-bottom: 4px;" class="infoandcost payment-info">
+        <div>Shipping & handling:</div>
+        <div>$4.99</div>
+      </div>
+      <hr class="divider">
+      <div class="infoandcost">
+        <div class="payment-info">Total before tax:</div>
+        <div class="payment-info">$47.74</div>
+      </div>
+      <div class="infoandcost payment-info">
+        <div class="payment-info">Estimated tax (10%):</div>
+        <div class="payment-info">$4.77</div>
+      </div>
+      <hr class="divider2">
+      <div class="finalcost">
+        <div class=>Order total:</div>
+        <div>$52.51</div>
+      </div>
+      <button class="placeorderbutton">Place your order</button>
+    </div>
+  </div>
+  <script type="module" src="javascript/checkout.js"></script>
+
+</body>
+
+</html>

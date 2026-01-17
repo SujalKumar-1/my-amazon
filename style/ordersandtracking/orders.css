@@ -1,0 +1,103 @@
+body{
+  margin:0;
+  font-family: 'roboto', sans-serif;
+}
+.main{
+  margin: 90px auto 100px auto;
+  max-width: 850px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.page-title{
+  font-weight: 700;
+  font-size: 26px;
+  margin-bottom: 25px;
+}
+.orders-grid{
+  display: grid;
+  grid-template-columns: 1fr;
+  row-gap: 50px;
+}
+.order-header{
+  padding: 20px 25px;
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(240, 242, 242);
+  border: 1px solid rgb(213,217,217);
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+.order-header-labels{
+  font-weight: 550;
+}
+.left-section{
+  display: flex;
+}
+.order-date{
+  margin-right: 45px;
+}
+.ordered-item-list{
+  border: 1px solid rgb(213,217,217);
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+  display: grid;
+  grid-template-columns: 110px 1fr 220px;
+  border-top: none;
+  padding: 40px 25px;
+  row-gap: 60px;
+  column-gap: 35px;
+}
+.product-image{
+  max-width: 110px;
+  max-height: 110px;
+}
+.product-name{
+  font-weight: 700;
+  margin-bottom: 5px;  
+
+}
+.arriving-date{
+  margin-bottom: 3px;
+}
+.product-quantity{
+  margin-bottom:8px ;
+}
+.buy-again-button{
+  background-color: rgb(255, 216, 20);
+  border: 1px solid rgb(252, 210, 0);
+  height: 38px;
+  font-size: 15px;
+  width: 140px;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+  cursor: pointer;
+
+}
+.buy-again-button:hover{
+  background-color: rgb(247, 202, 0);
+}
+.buy-again-button:active{
+  background-color: rgb(255, 216, 20);
+}
+.buy-again-image{
+  height: 25px;
+  margin-right: 15px;
+}
+.track-package-button{
+  width: 100%;
+  height: 36px;
+  background-color: white;
+  border:1px solid rgb(191, 197, 197);
+  border-radius: 6px;
+  font-size: 15px;
+  box-shadow: 0px 2px 5px rgb(213, 217, 217, 0.5);
+  cursor: pointer;
+}
+.track-package-button:hover{
+  background-color: rgb(244, 247, 247);
+}
+.track-package-button:active{
+  background-color: white;
+}

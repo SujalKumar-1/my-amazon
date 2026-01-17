@@ -1,0 +1,42 @@
+
+.checkout-header{
+  background-color: white;
+  height: 60px;
+  z-index: 1000;
+  position: fixed;
+  display: flex;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding-left: 30px;
+  padding-right: 30px;
+  justify-content:center ;
+}
+.checkout-content{
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 1100px;
+  align-items: center;
+  flex-direction: row;
+}
+.amazon-logo{
+  width: 100px;
+  margin-top: 12px;
+}
+.middle-section{
+  flex: 1;
+  text-align: center;
+  font-size: 25px;
+  font-weight: 500;
+  justify-content: center;
+}
+a{
+  text-decoration: none;
+}
+.right-side{
+  display: flex;
+  justify-content: right;
+  text-align: right;
+
+}
