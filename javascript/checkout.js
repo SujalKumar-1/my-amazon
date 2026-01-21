@@ -120,7 +120,7 @@ function orderRenderSummary() {
           saveToStorage();
         }
       })
-      document.querySelector(`.js-delivery-date-${productId}`).innerHTML = deliveryDate
+      orderRenderSummary()
     })
   });
 
